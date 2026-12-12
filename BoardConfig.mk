@@ -71,7 +71,7 @@ BOARD_VENDOR_RAMDISK_FRAGMENTS := dlkm
 BOARD_VENDOR_RAMDISK_FRAGMENT.dlkm.KERNEL_MODULE_DIRS := top
 
 BOARD_KERNEL_CMDLINE := \
-    mtdoops.fingerprint=$(LINEAGE_VERSION) \
+    mtdoops.fingerprint=$(CUSTOM_VERSION) \
     scsi_mod.scan=sync
 BOARD_BOOTCONFIG := \
     androidboot.hardware=qcom \
@@ -122,7 +122,7 @@ TARGET_COPY_OUT_SYSTEM_EXT := system_ext
 TARGET_COPY_OUT_VENDOR := vendor
 TARGET_COPY_OUT_VENDOR_DLKM := vendor_dlkm
 
--include vendor/lineage/config/BoardConfigReservedSize.mk
+-include vendor/custom/config/BoardConfigReservedSize.mk
 
 # Platform
 BOARD_USES_QCOM_HARDWARE := true
