@@ -1410,28 +1410,6 @@ vendor/etc/libnfc-nci.conf
 vendor/etc/libnfc-nxp.conf
 vendor/etc/libnfc-nxp_RF.conf:vendor/libnfc-nxp_RF.conf
 
-# Perf - from diting OS3.0.7.0.VLFMIXM
-vendor/bin/hw/vendor.qti.hardware.perf-hal-service|a7de0c554f750af6fa4fe9dadf7404d327697b92
-vendor/etc/init/vendor.qti.hardware.perf-hal-service.rc|3a399b83162e776f9737cb14a6ef4020c63a0204
-vendor/etc/perf/commonresourceconfigs.xml|73d730597e56234a75f47942e02f8cc2f0801548
-vendor/etc/perf/commonsysnodesconfigs.xml|31e331d17ce07f265c36c085fc10b640343ab34c
-vendor/etc/perf/perfboostsconfig.xml|68d8c776b784acf1204db0f1bb7db6cf99cac175
-vendor/etc/perf/perfboostselection.xml|56bf854c9208040bac54850c2c6701042aea2687
-vendor/etc/perf/targetconfig.xml|4593af0355cb75b8d2d22470519a8d3f0ec08d35
-vendor/etc/perf/targetresourceconfigs.xml|a4af23c017066bd6ce5537ae811d752fe9d13bf2
-vendor/etc/perf/targetsysnodesconfigs.xml|b9f5e7ba51efa170adb0ddfebd6eecc6b90b5b56
-vendor/etc/perf/thermal-boost.conf|a8edacde31c211c09e71b1c9b836e9990c214474
-vendor/etc/vintf/manifest/vendor.qti.hardware.perf.xml|3cf294c1718f2c4e2ae99345043027b6279b3de1
-vendor/lib64/libperfconfig.so|7fa09b3eab7861d5bb8c0db600d5c5a914b83f8c
-vendor/lib64/libperfgluelayer.so|d68422f4f0b3367d306a46f4b5c990843130cc52
-vendor/lib64/libperfioctl.so|eb915e8f6ed4440123773fe8bd6f2f15c3900543
-vendor/lib64/libqti-perfd-client.so|4304023356cef60bcda574a57563ca44be195108
-vendor/lib64/libqti-perfd.so|3c0f50f5e452b28f9d0bbef30cf01b0e328f2ab7
-vendor/lib64/libqti-util.so|eed43efbe545b4a240b764edcdc82864f469dfd8
-vendor/lib64/libthermalclient.so|cf6b84f55093bec854238386e15b02ef961cc72c
-vendor/lib64/vendor.qti.memory.pasrmanager@1.0.so|1d5d97dd4702f1e5c0acbdbba78a793d9fe14298
-vendor/lib64/vendor.qti.memory.pasrmanager@1.1.so|e467944218f4334ab977b6480fd8df7d07acc4a3
-
 # Peripheral manager - from diting OS3.0.7.0.VLFMIXM
 vendor/bin/pm-proxy|2e647a20a62050907a2e89f9bc2f97fff9416faa
 vendor/bin/pm-service|dfa886f157dfd13b6aac5cb6206a8bcb84f3c7d4
@@ -1854,6 +1832,7 @@ vendor/bin/mi_thermald|a50431989721b9c53af5fdeaa976fc0f9a33ad0c
 vendor/bin/thermal-engine-v2|567dff4d0c7b84bfef0475802d778824ed03f363
 vendor/etc/init/hw/init.mi_thermald.rc|6505d89e19957888612d89f6769585a7d26af080
 vendor/etc/init/init_thermal-engine-v2.rc|9771ade320d4a38f1e6ed849829cba74b9e5e4e1
+vendor/lib64/libthermalclient.so|cf6b84f55093bec854238386e15b02ef961cc72c
 
 # Thermal engine
 vendor/etc/thermal-4k.conf
